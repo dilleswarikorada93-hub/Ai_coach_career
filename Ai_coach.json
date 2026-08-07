@@ -1,0 +1,33 @@
+{
+  "appName": "Women's Career Advancement Coach",
+  "description": "An AI coach that helps women achieve career growth through personalized guidance.",
+  "model": "Claude 3.5 Sonnet",
+  "widgets": [
+    {
+      "type": "textInput",
+      "label": "Current Role",
+      "id": "current_role"
+    },
+    {
+      "type": "textInput",
+      "label": "Career Goal",
+      "id": "career_goal"
+    },
+    {
+      "type": "dropdown",
+      "label": "Experience Level",
+      "options": [
+        "Entry Level",
+        "Mid Level",
+        "Senior Level",
+        "Leadership"
+      ],
+      "id": "experience"
+    },
+    {
+      "type": "textOutput",
+      "label": "Career Coaching Advice",
+      "prompt": "You are an expert women's career coach. Based on the user's current role: {{current_role}}, career goal: {{career_goal}}, and experience level: {{experience}}, provide personalized career guidance, skills to develop, networking tips, leadership advice, and a 90-day action plan."
+    }
+  ]
+}
